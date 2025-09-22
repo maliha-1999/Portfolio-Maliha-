@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mst. Maliha Mobassira — Portfolio</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="mediaqueries.css">
+
+  <!-- Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <meta name="theme-color" content="#071024">
+</head>
+<body>
+  <!-- HEADER -->
+  <header class="site-header" id="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#home">Mst.<span class="accent">Maliha</span> Mobassira</a>
+
+      <nav id="desktop-nav" class="nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a data-link href="#home">Home</a></li>
+          <li><a data-link href="#about">About</a></li>
+          <li><a data-link href="#skills">Skills</a></li>
+          <li><a data-link href="#experience">Experience</a></li>
+          <li><a data-link href="#projects">Projects</a></li>
+          <li><a data-link href="#hire">Hire Me</a></li>
+          <li><a data-link href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <!-- Header buttons (desktop) -->
+        <a class="btn btn-outline" href="./assets/resume-example.pdf" download>Download CV</a>
+        <a class="btn btn-primary" href="./assets/certificates.pdf" target="_blank" rel="noopener">View Certificates</a>
+
+        <!-- Hamburger (3 lines icon) -->
+        <button id="hamburger" class="hamburger" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">
+          <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <nav id="mobile-menu" class="mobile-menu" aria-hidden="true">
+      <ul>
+        <li><a data-link-mobile href="#home">Home</a></li>
+        <li><a data-link-mobile href="#about">About</a></li>
+        <li><a data-link-mobile href="#skills">Skills</a></li>
+        <li><a data-link-mobile href="#experience">Experience</a></li>
+        <li><a data-link-mobile href="#projects">Projects</a></li>
+        <li><a data-link-mobile href="#hire">Hire Me</a></li>
+        <li><a data-link-mobile href="#contact">Contact</a></li>
+        <li class="divider"></li>
+        <!-- Same actions available on mobile -->
+        <li class="menu-actions">
+          <a class="btn btn-outline" href="./assets/resume-example.pdf" download>Download CV</a>
+          <a class="btn btn-primary" href="./assets/certificates.pdf" target="_blank" rel="noopener">View Certificates</a>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main" role="main">
+<!-- HERO / INTRO -->
+<section id="home" class="hero section">
+  <div class="container hero-grid">
+    <div class="hero-content reveal">
+      <p class="eyebrow">Hello — I'm</p>
+      <h1 class="hero-title">Mst. <span class="accent">Maliha Mobassira</span></h1>
+      <p class="hero-sub">Final Year CSE • ML, NLP &  Aspiaring Web Development Enthusiast </p>
+      <p class="hero-p">
+        Passionate about building innovative web applications, implementing Machine Learning & NLP solutions, and delivering projects that make a real-world impact.
+      </p>
+      <p class="typed-line">I work on: <span id="typed-text" aria-live="polite"></span></p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#signup">Sign up</a>
+        <a class="btn btn-outline" href="#login">Log in</a>
+      </div>
+
+      <div class="hero-meta">
+        <div class="meta-item"><strong>From:</strong><span>Dhaka, Bangladesh</span></div>
+        <div class="meta-item"><strong>Education:</strong><span>Urea Sar Karkhana College (SSC & HSC), IIUC (B.Sc CSE)</span></div>
+        <div class="meta-item"><strong>Skills:</strong><span>Web Development (HTML, CSS, JS, Node.js), ML, NLP, AI, Robotics</span></div>
+      </div>
+
+      <div class="socials">
+        <a class="social" href="https://github.com/maliha-1999" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a class="social" href="https://www.linkedin.com/in/mst-maliha-mobassira-458633339" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div>
+    </div>
+
+    <div class="hero-media reveal">
+      <div class="profile-frame">
+        <img src="./assets/profile-pic.jpg" alt="Maliha Mobassira profile" class="profile-img">
+        <!-- <div class="profile-badge">Final-year CSE  <br>• Full-stack Web Developer <br>• ML & NLP Enthusiast</div> -->
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section container reveal">
+      <div class="section-header">
+        <h3 class="section-eyebrow highlight-h3">About</h3>
+        <h2 class="section-title">About Me</h2>
+      </div>
+
+      <div class="about-grid">
+        <div class="about-card">
+          <img src="./assets/about-pic.jpg" alt="Maliha at work" class="about-image">
+        </div>
+
+        <div class="about-details">
+         <p>
+  I'm <strong>Maliha</strong> — a curiosity-driven, research-oriented developer who enjoys building reproducible ML systems, practical demos, and clean front-end interfaces. <br> 
+</p>
+<p>
+  In addition to individual projects, I have collaborated on numerous group projects, including an <strong>Apartment Management System</strong>, multiple <strong>E-commerce websites</strong>, <strong>To-do list apps</strong>, and other interactive web applications. These experiences strengthened my teamwork, project management, and full-stack development skills.
+</p>
+<p>
+  I also work with Linux/Kali for experimentation, security, and networking tools. I am always open to collaborations on research or practical projects where I can contribute with ML, NLP, or web development expertise.
+</p>
+
+          <ul class="bio-list">
+            <li><strong>Location:</strong> Dhaka, Bangladesh</li>
+            <li><strong>College:</strong> Urea Sar Karkhana College (SSC, HSC) — B.Sc CSE at IIUC (ongoing)</li>
+            <li><strong>Interests:</strong> ML, NLP, AI for healthcare, Linux, Web apps, Research & Writing</li>
+            <li><strong>Teamwork:</strong> I enjoy collaborative projects across front-end, ML, and deployment.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+
+
+<!-- SKILLS / EXPERTISE -->
+<section id="skills" class="section container reveal">
+  <div class="section-header">
+    <h3 class="section-eyebrow highlight-h3">Skills</h3>
+    <h2 class="section-title">Skills & Expertise</h2>
+  </div>
+
+  <div class="skills-list">
+    <article class="skill-card">
+      <h3 class="highlight-h3">Machine Learning & AI</h3>
+      <p>Built ensemble models (Random Forest, XGBoost, Stacking) for <em>Sugarcane Yield Prediction</em>, accepted at a symposium. Designed end-to-end ML pipelines from data preprocessing to model deployment, improving prediction accuracy and reproducibility.</p>
+    </article>
+
+    <article class="skill-card">
+      <h3 class="highlight-h3">Natural Language Processing</h3>
+      <p>Developed a hybrid multilingual text summarization system for English, Bangla, and Banglish using WGSS-based extractive clustering combined with Transformer-based abstractive generation. Enhanced content fluency, relevance, and readability across languages.</p>
+    </article>
+
+    <article class="skill-card">
+      <h3 class="highlight-h3">Healthcare AI</h3>
+      <p>Implemented an interpretable pipeline for <em>Speech Delay & Autism Detection</em> using Association Rule Mining (ARM) on Q-Chat-10 data. Extracted clinically relevant patterns to assist in early ASD screening and research.</p>
+    </article>
+
+    <article class="skill-card">
+      <h3 class="highlight-h3">Web Development</h3>
+      <p>Built responsive, interactive, and user-friendly web applications individually and in groups. Projects include an <strong>Apartment Management System</strong>, several <strong>E-commerce websites</strong>, and <strong>To-do list apps</strong>. Utilized HTML, CSS, JavaScript, and Node.js to create scalable front-end and back-end solutions.</p>
+    </article>
+
+    <article class="skill-card">
+      <h3 class="highlight-h3">Linux & Security</h3>
+      <p>Hands-on experience with Kali Linux. Created a secure VPN using OpenVPN with AES-256-GCM encryption, PKI, and TLS-auth to ensure data confidentiality, integrity, and authenticity. Conducted experiments and security testing for personal projects.</p>
+    </article>
+
+    <article class="skill-card">
+      <h3 class="highlight-h3">Robotics & Competitions</h3>
+      <p>Participated in line-following robot competitions organized by KUET Ignition. Gained practical experience with sensors, microcontrollers, and automation principles, while improving teamwork and problem-solving skills in competitive environments.</p>
+    </article>
+
+    <article class="skill-card">
+      <h3 class="highlight-h3">Research & Writing</h3>
+      <p>Authored and co-authored multiple research papers and presentations in ML, NLP, and Healthcare AI. Skilled in academic writing, reproducible experiments, and presenting research at symposiums and workshops.</p>
+    </article>
+  </div>
+</section>
+
+
+<!-- EXPERIENCE & INVOLVEMENT -->
+<section id="experience" class="section container reveal">
+  <div class="section-header">
+    <h3 class="section-eyebrow highlight-h3">Experience</h3>
+    <h2 class="section-title">Experience & Involvement</h2>
+  </div>
+
+  <div class="cards-grid">
+    <article class="card reveal">
+      <img src="./assets/iiuc-club.jpg" alt="IIUC Computer Club" class="card-img" loading="lazy">
+      <h3 class="highlight-h3">IIUC Computer Club</h3>
+      <ul>
+        <li><strong>Assistant Research & Development Secretary</strong> — 2022 & 2023</li>
+        <li><strong>Assistant Cultural Secretary</strong> — 2023 & 2024</li>
+      </ul>
+      <p>Organized workshops and coding sessions, many research-oriented sessions. Presented talks and assisted beginners in frontend labs. Attended multiple seminars on development and programming, improving skills and staying updated with the latest technologies.</p>
+    </article>
+
+    <article class="card reveal">
+      <img src="./assets/hult.png" alt="HULT Prize IIUC" class="card-img" loading="lazy">
+      <h3 class="highlight-h3">HULT Prize — IIUC</h3>
+      <ul>
+        <li><strong>Associate</strong> — 2021 & 2022</li>
+        <li><strong>Media & Content Department</strong> — 2023 & 2024</li>
+      </ul>
+      <p>Prepared event content, social posts, and documentation. Collaborated on outreach and editing. Gained valuable experience in writing and communication, and mentored subordinates in effective content creation and editorial skills. Participated in development seminars and programming workshops to enhance technical and creative abilities.</p>
+    </article>
+
+    <article class="card reveal">
+      <img src="./assets/ieee.jpg" alt="IEEE Student Branch IIUC" class="card-img" loading="lazy">
+      <h3 class="highlight-h3">IEEE Student Branch — IIUC</h3>
+      <ul>
+        <li><span><strong>Newsletter Sub-Editor — 2024</strong></span></li>
+      </ul>
+      <p>Compiled and edited newsletters, managed a variety of content, and oversaw the planning and scheduling of social media posts to enhance the branch's online presence. Collaborated closely with team members to ensure timely publication, maintained content quality, and actively assisted in organizing and promoting student events. Attended technical seminars and programming workshops to strengthen skills.</p>
+    </article>
+
+    <article class="card reveal">
+      <img src="./assets/ieee-ras.jpg" alt="IEEE RAS IIUC" class="card-img" loading="lazy">
+      <h3 class="highlight-h3">IEEE Robotics & Automation Society — IIUC</h3>
+      <ul>
+        <li><span ><strong>Membership Coordinator — 2024</strong></span></li>
+      </ul>
+      <p>Assisted in organizing robotics competitions, logistics, and AI project showcases. Participated in workshops and seminars on robotics, AI, and programming to improve technical knowledge and practical skills.</p>
+    </article>
+
+    <article class="card reveal">
+      <img src="./assets/olympiad1.jpg" alt="Youth Voice" class="card-img" loading="lazy">
+      <h3 class="highlight-h3">Youth Voice</h3><br>
+      <p><strong>Volunteer</strong></p> 
+      <p>Managed event coordination, technical support, and outreach during district-level competitions. Attended several development seminars and programming-related workshops to enhance organizational and technical skills.</p>
+    </article>
+
+    <article class="card reveal">
+      <img src="./assets/olympiad.png" alt="Divisional Science Olympiad" class="card-img" loading="lazy">
+      <h3 class="highlight-h3">Divisional Science Olympiad</h3><br>
+      <p><strong>Volunteer & Organizer — District events</strong></p>
+      <p>Managed event coordination, technical support, and outreach during district-level competitions. Participated in development seminars and programming workshops to gain deeper understanding and hands-on experience.</p>
+    </article>
+  </div>
+</section>
+
+
+
+
+    <!-- PROJECTS SHOWCASE -->
+    <section id="projects" class="section container reveal">
+      <div class="section-header">
+        <h3 class="section-eyebrow highlight-h3">Work</h3>
+        <h2 class="section-title">Projects & Research</h2>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img src="./assets/project-sugarcane.jpg" alt="Sugarcane yield prediction" class="project-img">
+          </div>
+          <div class="project-body">
+            <h3 class="highlight-h3">Sugarcane Yield Prediction</h3> <br>
+            <p><b>Ensemble ML,RandomForest,Stacking</b></p>
+            <p class="project-desc">Forecasted sugarcane yield using ensemble ML. Accepted paper at symposium, demonstrating practical agricultural optimization.</p>
+            <div class="card-actions">
+               <a class="btn btn-outline small" href="https://ieeexplore.ieee.org/document/10084094" target="_blank" rel="noopener">Cite</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Paper / PDF</a>
+              
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img src="./assets/project-speech.jpg" alt="Speech delay detection" class="project-img">
+          </div>
+          <div class="project-body">
+            <h3 class="highlight-h3">Speech Delay & Autism Detection</h3>
+            <p> <b>Association Rule Mining</b>
+               </p>
+            <p class="project-desc">Developed interpretable pipeline for early ASD detection using ARM on Q-Chat-10 data, providing actionable insights for clinicians.</p>
+            <div class="card-actions">
+              <a class="btn btn-outline small" href="#" target="_blank" rel="noopener">View Code</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Paper / PDF</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-media">
+            <img src="./assets/project-nlp.jpg" alt="NLP summarization" class="project-img">
+          </div>
+          <div class="project-body">
+            <h3 class="highlight-h3">NLP — Text Summarization (Ongoing)</h3>
+            <p><h4><b>Hybrid Extractive & Abstractive </b></h4></p>
+            <p class="project-desc">Built hybrid summarization system combining WGSS-based extractive clustering and Transformer-based abstractive method </p>
+            <div class="card-actions">
+              <a class="btn btn-outline small" href="#" target="_blank" rel="noopener">Repository</a>
+              <a class="btn small" href="#" target="_blank" rel="noopener">Notebook</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HIRE ME -->
+    <section id="hire" class="section container reveal">
+      <div class="section-header">
+        <h3 class="section-eyebrow highlight-h3">Work with me</h3>
+        <h2 class="section-title">Hire Me</h2>
+      </div>
+
+      <div class="hire-grid">
+        <div class="hire-card">
+          <p>I build reproducible ML models, deployable demos, and clean front-end interfaces. I work with Linux and Kali for research and security experiments. I value clarity in code, reproducible notebooks, and collaboration with researchers and developers.</p>
+
+          <ul class="hire-list">
+            <li>Project development: ML pipelines → API → front-end demo</li>
+            <li>Research: experiments, evaluation, paper writing, reproducible notebooks</li>
+            <li>Dev tools: Git, Docker, Linux (Kali), PostgreSQL</li>
+          </ul>
+
+          <div class="hire-actions">
+            <a class="btn btn-primary" href="./assets/certificates.pdf" target="_blank" rel="noopener">Get in touch With me </a>
+            <a class="btn btn-outline" href="mailto:mmobassira389@gmail.com">Email me</a>
+          </div>
+        </div>
+
+        <aside class="hire-aside">
+          <h4>Quick Links:</h4>
+          <ul class="quick-links">
+            <li><a href="https://github.com/maliha-1999" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/mst-maliha-mobassira-458633339" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="./assets/resume-example.pdf" download>Download CV</a></li>
+            <li><a href="./assets/certificates.pdf" target="_blank" rel="noopener">View Certificates</a></li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section container reveal">
+      <div class="section-header">
+        <h3 class="section-eyebrow highlight-h3">Contact</h3>
+        <h2 class="section-title">Get in Touch</h2>
+      </div>
+
+      <div class="contact-grid">
+        <form class="contact-form" action="mailto:mmobassira389@gmail.com" method="post" enctype="text/plain">
+          <label for="name">Name</label>
+          <input type="text" name="name" id="name" required>
+
+          <label for="email">Email</label>
+          <input type="email" name="email" id="email" required>
+
+          <label for="message">Message</label>
+          <textarea name="message" id="message" rows="6" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+
+        <div class="contact-info">
+          <p><strong>Email:</strong> mmobassira389@gmail.com</p>
+          <p><strong>Phone:</strong> +8801719397767</p>
+          <p><strong>Location:</strong> Dhaka, Bangladesh</p>
+          <div class="socials-contact">
+            <a class="social" href="https://github.com/maliha-1999" target="_blank" rel="noopener noreferrer"><i class="bi bi-github"></i></a>
+            <a class="social" href="https://www.linkedin.com/in/mst-maliha-mobassira-458633339" target="_blank" rel="noopener noreferrer"><i class="bi bi-linkedin"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- AUTH MODALS -->
+  <!-- Login -->
+  <div id="login-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="login-title">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <h3 class="modal-title" id="login-title">Log in</h3>
+      <form id="login-form" class="auth-form">
+        <div id="login-msg" class="form-msg" aria-live="polite"></div>
+
+        <label for="login-email">Email</label>
+        <input id="login-email" name="email" type="email" placeholder="you@example.com" required>
+
+        <div class="input-group">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" placeholder="••••••••" required>
+          <button type="button" class="toggle-pass" data-target="#login-password" aria-label="Show password">
+            <i class="bi bi-eye"></i>
+          </button>
+        </div>
+
+        <div class="form-row between">
+          <a href="#forgot" class="link subtle" data-open="forgot">Forgot password?</a>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Log in</button>
+
+        <div class="or">or</div>
+
+        <div class="social-login">
+          <a class="btn-social google" href="#"><i class="bi bi-google"></i> Continue with Google</a>
+          <a class="btn-social github" href="#"><i class="bi bi-github"></i> Continue with GitHub</a>
+          <a class="btn-social apple" href="#"><i class="bi bi-apple"></i> Continue with Apple</a>
+        </div>
+
+        <p class="switch">Don’t have an account? <a href="#signup" data-open="signup" class="link">Sign up</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Sign up -->
+  <div id="signup-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="signup-title">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <h3 class="modal-title" id="signup-title">Create account</h3>
+      <form id="signup-form" class="auth-form">
+        <div id="signup-msg" class="form-msg" aria-live="polite"></div>
+
+        <div class="grid-2">
+          <div>
+            <label for="first-name">First name</label>
+            <input id="first-name" name="firstName" type="text" placeholder="Maliha" required>
+          </div>
+          <div>
+            <label for="last-name">Last name</label>
+            <input id="last-name" name="lastName" type="text" placeholder="Mobassira" required>
+          </div>
+        </div>
+
+        <label for="signup-email">Email</label>
+        <input id="signup-email" name="email" type="email" placeholder="you@example.com" required>
+
+        <div class="input-group">
+          <label for="signup-password">Password</label>
+          <input id="signup-password" name="password" type="password" placeholder="Create a password (min 6 chars)" minlength="6" required>
+          <button type="button" class="toggle-pass" data-target="#signup-password" aria-label="Show password">
+            <i class="bi bi-eye"></i>
+          </button>
+        </div>
+
+        <button type="submit" class="btn btn-primary w-100">Sign up</button>
+
+        <div class="or">or</div>
+
+        <div class="social-login">
+          <a class="btn-social google" href="#"><i class="bi bi-google"></i> Continue with Google</a>
+          <a class="btn-social github" href="#"><i class="bi bi-github"></i> Continue with GitHub</a>
+          <a class="btn-social apple" href="#"><i class="bi bi-apple"></i> Continue with Apple</a>
+        </div>
+
+        <p class="switch">Already have an account? <a href="#login" data-open="login" class="link">Log in</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- Forgot password -->
+  <div id="forgot-modal" class="modal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="forgot-title">
+    <div class="modal-dialog">
+      <button class="modal-close" aria-label="Close"><i class="bi bi-x-lg"></i></button>
+      <h3 class="modal-title" id="forgot-title">Reset password</h3>
+      <form id="forgot-form" class="auth-form">
+        <div id="forgot-msg" class="form-msg" aria-live="polite"></div>
+
+        <label for="forgot-email">Email</label>
+        <input id="forgot-email" name="email" type="email" placeholder="you@example.com" required>
+        <button type="submit" class="btn btn-primary w-100">Send reset link</button>
+        <p class="switch">Remembered it? <a href="#login" data-open="login" class="link">Back to Log in</a></p>
+      </form>
+    </div>
+  </div>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul class="footer-links">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#hire">Hire Me</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <!-- <div class="socials-footer">
+        <a class="social" href="https://github.com/maliha-1999" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        <a class="social" href="https://www.linkedin.com/in/mst-maliha-mobassira-458633339" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      </div> -->
+      <div class="copyright">
+        © <span id="year">2025</span> Mst. Maliha Mobassira. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
